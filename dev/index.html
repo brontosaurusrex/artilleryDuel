@@ -14,8 +14,8 @@
     <script>
       addEventListener('error',function(e){if(!document.documentElement.classList.contains('game-loading'))return;if(e.message||['SCRIPT','LINK'].includes(e.target?.tagName)){var p=document.querySelector('#game-loading p');if(p){p.hidden=false;p.textContent='Could not load the game. Please reload the page.'}}},true);
     </script>
-    <script type="module" crossorigin src="./assets/index-D2361bU-.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CJM8-Otc.css">
+    <script type="module" crossorigin src="./assets/index-DQaeC-Oa.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BgVqQ2SG.css">
   </head>
   <body aria-busy="true">
     <div id="game-loading" role="status" aria-live="polite" aria-label="Loading game"><div><p hidden></p><div class="loading-pulse" aria-hidden="true"></div><noscript>Enable JavaScript to play.</noscript></div></div>
@@ -370,18 +370,22 @@
             <div class="handoff-card" id="handoff-card">
               <span class="eyebrow">Choose a match</span>
               <div role="group" aria-label="Match mode">
-                <button class="primary-button" id="ready-button" aria-describedby="free-for-all-description">
-                  Free-for-All <span aria-hidden="true">↗</span>
-                </button>
-                <p class="mode-description" id="free-for-all-description">
-                  Three tanks. Every tank fights for itself.
-                </p>
-                <button class="primary-button" id="outnumbered-button" aria-describedby="outnumbered-description">
-                  Outnumbered <span aria-hidden="true">↗</span>
-                </button>
-                <p class="mode-description" id="outnumbered-description">
-                  You play Red. Blue and Yellow both come after you.
-                </p>
+                <div role="group" aria-labelledby="free-for-all-label" aria-describedby="free-for-all-description">
+                  <div class="match-choice">
+                    <span id="free-for-all-label">Free-for-All</span>
+                    <button id="ready-button" title="Wait for each shot to resolve">Normal</button>
+                    <button id="free-for-all-fast" title="Shots can overlap · 5-second reload">Fast</button>
+                  </div>
+                  <p class="mode-description" id="free-for-all-description">Every tank for itself.</p>
+                </div>
+                <div role="group" aria-labelledby="outnumbered-label" aria-describedby="outnumbered-description">
+                  <div class="match-choice">
+                    <span id="outnumbered-label">Outnumbered</span>
+                    <button id="outnumbered-button" title="Wait for each shot to resolve">Normal</button>
+                    <button id="outnumbered-fast" title="Shots can overlap · 5-second reload">Fast</button>
+                  </div>
+                  <p class="mode-description" id="outnumbered-description">You’re Red vs. both AIs.</p>
+                </div>
               </div>
               <button class="text-button" id="handoff-random">
                 Random biome <span aria-hidden="true">↗</span>
@@ -410,7 +414,7 @@
             role="alert"
             hidden
           ></div>
-          <aside class="control-panel" aria-label="Shot controls">
+          <aside class="control-panel" aria-label="Shot controls" hidden>
             <div class="control-heading">
               <h2 id="active-name">Red's move.</h2>
               <div class="turn-heading">
