@@ -14,8 +14,8 @@
     <script>
       addEventListener('error',function(e){if(!document.documentElement.classList.contains('game-loading'))return;if(e.message||['SCRIPT','LINK'].includes(e.target?.tagName)){var p=document.querySelector('#game-loading p');if(p){p.hidden=false;p.textContent='Could not load the game. Please reload the page.'}}},true);
     </script>
-    <script type="module" crossorigin src="./assets/index-DQaeC-Oa.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BgVqQ2SG.css">
+    <script type="module" crossorigin src="./assets/index-CQey2Fu9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-mYwTnNob.css">
   </head>
   <body aria-busy="true">
     <div id="game-loading" role="status" aria-live="polite" aria-label="Loading game"><div><p hidden></p><div class="loading-pulse" aria-hidden="true"></div><noscript>Enable JavaScript to play.</noscript></div></div>
@@ -373,16 +373,16 @@
                 <div role="group" aria-labelledby="free-for-all-label" aria-describedby="free-for-all-description">
                   <div class="match-choice">
                     <span id="free-for-all-label">Free-for-All</span>
-                    <button id="ready-button" title="Wait for each shot to resolve">Normal</button>
-                    <button id="free-for-all-fast" title="Shots can overlap · 5-second reload">Fast</button>
+                    <button id="ready-button" title="Shots resolve before the next turn · 60 seconds to fire">Normal</button>
+                    <button id="free-for-all-fast" title="Shots can overlap · 5-second reload · 20 seconds to fire">Fast</button>
                   </div>
                   <p class="mode-description" id="free-for-all-description">Every tank for itself.</p>
                 </div>
                 <div role="group" aria-labelledby="outnumbered-label" aria-describedby="outnumbered-description">
                   <div class="match-choice">
                     <span id="outnumbered-label">Outnumbered</span>
-                    <button id="outnumbered-button" title="Wait for each shot to resolve">Normal</button>
-                    <button id="outnumbered-fast" title="Shots can overlap · 5-second reload">Fast</button>
+                    <button id="outnumbered-button" title="Shots resolve before the next turn · 60 seconds to fire">Normal</button>
+                    <button id="outnumbered-fast" title="Shots can overlap · 5-second reload · 20 seconds to fire">Fast</button>
                   </div>
                   <p class="mode-description" id="outnumbered-description">You’re Red vs. both AIs.</p>
                 </div>
@@ -512,8 +512,10 @@
                   <span>GENTLE NUDGE</span><span>ALL IN</span>
                 </div>
               </div>
-              <button class="fire-button" id="fire-button">
-                Fire shot <span aria-hidden="true">↗</span>
+              <button class="fire-button" id="fire-button" aria-label="Fire shot" aria-describedby="shot-clock">
+                <span class="fire-label">Fire shot</span>
+                <span class="fire-arrow" aria-hidden="true">↗</span>
+                <span class="shot-clock" id="shot-clock" hidden></span>
               </button>
             </fieldset>
             <div class="route-tools" id="route-tools">
