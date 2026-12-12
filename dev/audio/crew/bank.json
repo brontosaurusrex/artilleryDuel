@@ -327,6 +327,12 @@
       "text": "I need a medic!",
       "duration": 1.94,
       "sha256": "bc7fcd8134ed1b4ade8ce2d31dfb6c7a08609f5b9fdb60f50feb2aa60860e309"
+    },
+    "fire-now": {
+      "file": "fire-now-b-v1.opus",
+      "text": "Fire, fire, fire!",
+      "duration": 2.2,
+      "sha256": "1add25b3d844fac7f1103b7abda2ded558e48a6c22b803a52eab9ec0dcc3f0ba"
     }
   },
   "generation": {
@@ -372,6 +378,11 @@
       "turn": {
         "text": "Fire when ready.",
         "sha256": "d618ea0e95c52d80d438727d47763a296c34fb9cd8d0a9f532a8223766b94b73",
+        "seed": 42
+      },
+      "fire-now": {
+        "text": "Fire, fire, fire!",
+        "sha256": "5e53eb1ea1225f7ae0def62ddf7329021e9a6f2d36b4a4d234bc4f97a32cecbe",
         "seed": 42
       },
       "victory": {
