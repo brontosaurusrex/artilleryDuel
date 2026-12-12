@@ -1,0 +1,6 @@
+Fixed Pixel uses glyphs from the X.Org Misc Fixed 4x6 bitmap font,
+contributed by Janne V. Kujala and maintained by Markus Kuhn.
+
+Original font notice: "Public domain font.  Share and enjoy."
+
+Source: https://sources.debian.org/src/xfonts-base/1%3A1.0.5%2Bnmu1/font-misc-misc/4x6.bdf
