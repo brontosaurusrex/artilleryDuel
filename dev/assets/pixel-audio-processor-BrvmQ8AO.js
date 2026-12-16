@@ -13,8 +13,7 @@ class PixelAudioProcessor extends AudioWorkletProcessor {
       if (this.phase >= 1 - 1e-9) {
         this.phase -= 1;
         for (let channel = 0; channel < output.length; channel++) {
-          const value = input[channel]?.[frame] ?? 0;
-          this.held[channel] = Math.max(-128, Math.min(127, Math.round(value * 128))) / 128;
+          this.held[channel] = input[channel]?.[frame] ?? 0;
         }
       }
       for (let channel = 0; channel < output.length; channel++)
