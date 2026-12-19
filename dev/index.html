@@ -14,8 +14,8 @@
     <script>
       addEventListener('error',function(e){if(!document.documentElement.classList.contains('game-loading'))return;if(e.message||['SCRIPT','LINK'].includes(e.target?.tagName)){var p=document.querySelector('#game-loading p');if(p){p.hidden=false;p.textContent='Could not load the game. Please reload the page.'}}},true);
     </script>
-    <script type="module" crossorigin src="./assets/index-CQGTXrrX.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-tqyvhbCq.css">
+    <script type="module" crossorigin src="./assets/index-DzqH417k.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BN_qxjHn.css">
   </head>
   <body aria-busy="true">
     <div id="game-loading" role="status" aria-live="polite" aria-label="Loading game"><div><p hidden></p><div class="loading-pulse" aria-hidden="true"></div><noscript>Enable JavaScript to play.</noscript></div></div>
@@ -367,6 +367,11 @@
           <div class="handoff" id="handoff">
             <div class="handoff-card" id="handoff-card">
               <span class="eyebrow">Choose a match</span>
+              <div class="ai-difficulty" role="group" aria-label="AI difficulty">
+                <span>AI</span>
+                <button id="ai-basic" aria-pressed="true" title="Short memory and wider shots">Basic</button>
+                <button id="ai-intermediate" aria-pressed="false" title="Scouts for clear views, remembers sightings and estimates incoming fire">Intermediate</button>
+              </div>
               <div role="group" aria-label="Match mode">
                 <div role="group" aria-labelledby="free-for-all-label" aria-describedby="free-for-all-description">
                   <div class="match-choice">

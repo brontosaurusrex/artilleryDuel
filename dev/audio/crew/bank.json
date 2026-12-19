@@ -333,6 +333,60 @@
       "text": "Fire, fire, fire!",
       "duration": 2.2,
       "sha256": "1add25b3d844fac7f1103b7abda2ded558e48a6c22b803a52eab9ec0dcc3f0ba"
+    },
+    "fall-short": {
+      "file": "fall-short-b-v1.opus",
+      "text": "Short! Give it a little more!",
+      "duration": 2.69,
+      "sha256": "20b546d73c076f64d3e719b81c5ba8e0a8ff628069f7b71d37593dfc47c82e31"
+    },
+    "fall-long": {
+      "file": "fall-long-b-v1.opus",
+      "text": "Too far! Bring it back!",
+      "duration": 2.56,
+      "sha256": "778d440ac1f27afdf9498d7874a3d1d9f7ecfe832deb6cf183d7fc4167f508e2"
+    },
+    "fall-left": {
+      "file": "fall-left-b-v1.opus",
+      "text": "Left of target!",
+      "duration": 1.58,
+      "sha256": "bd414439472c0c9747e070d17c816f09ab7007f2072e2ca2d81cdc595ada267f"
+    },
+    "fall-right": {
+      "file": "fall-right-b-v1.opus",
+      "text": "Right of target!",
+      "duration": 1.5,
+      "sha256": "a7c94bc1dcea4f8a2f9c3be4a76628a83f7f711be8cb0c6fdd381377336ef087"
+    },
+    "range-left": {
+      "file": "range-left-b-v1.opus",
+      "text": "Range is good! A little left!",
+      "duration": 2.18,
+      "sha256": "f2020089d92525fae72d068c40fcc4e780e05dc0f0be2539d6f4599a5db81a46"
+    },
+    "range-right": {
+      "file": "range-right-b-v1.opus",
+      "text": "Range is good! A little right!",
+      "duration": 2.82,
+      "sha256": "8ed4299d255e5cf9b4f060992642ee89803557356d25ca3bd68aef637b7757bf"
+    },
+    "lost-sight": {
+      "file": "lost-sight-b-v1.opus",
+      "text": "We've lost sight of the target.",
+      "duration": 2.1,
+      "sha256": "3931daafb3e24c55b177e289d249a8bf4b90c0bbad0472ab662e47f2a328346f"
+    },
+    "ridge": {
+      "file": "ridge-b-v1.opus",
+      "text": "He's behind that ridge.",
+      "duration": 1.93,
+      "sha256": "d9bfbf8cee95eae001439003e2c33f46929941aa944cf813fa104046b849ac17"
+    },
+    "aircraft": {
+      "file": "aircraft-b-v1.opus",
+      "text": "Aircraft incoming! Take cover!",
+      "duration": 2.41,
+      "sha256": "e774e3d9152c70301800dc244616e35500093945c3bc91037fa6c3d0d83de779"
     }
   },
   "generation": {
@@ -393,6 +447,51 @@
       "move-ready": {
         "text": "Driver ready. Awaiting orders.",
         "sha256": "c81ed416f8e1c073aae5f958da386e69f69e435f35858b18294b4cc98bacbea3",
+        "seed": 42
+      },
+      "fall-short": {
+        "text": "Short! Give it a little more!",
+        "sha256": "0f7fc35490776948eb7670ce9da3e367d9ce3b252988b2d7830cd601a999d89a",
+        "seed": 42
+      },
+      "fall-long": {
+        "text": "Too far! Bring it back!",
+        "sha256": "16d8c7890edcfdc28aa5c810aa4224740b39b08351cbcf864d628934bc35d1bc",
+        "seed": 42
+      },
+      "fall-left": {
+        "text": "Left of target!",
+        "sha256": "04b9f551146c0538fb6ed063a1211316cad9a4eec7b3bfd4dbdec464dc1f5a76",
+        "seed": 42
+      },
+      "fall-right": {
+        "text": "Right of target!",
+        "sha256": "53a025a9d1a4bac78a2f6afa3a1859176006a5d04130089929e8941a5404850c",
+        "seed": 42
+      },
+      "range-left": {
+        "text": "Range is good! A little left!",
+        "sha256": "c99af76c3047b059e264c6c789048df5b6e966c0acc0b1860d580553aaccc501",
+        "seed": 42
+      },
+      "range-right": {
+        "text": "Range is good! A little right!",
+        "sha256": "26e726ca765b6d57f75190ff12cbe09c251f4fd0fdb3d263a7a3b227dcdd72e1",
+        "seed": 42
+      },
+      "lost-sight": {
+        "text": "We've lost sight of the target.",
+        "sha256": "be749ed88432756a97ed883e30e9a59bb1127aab319909b86afa638a2a2c2e4a",
+        "seed": 42
+      },
+      "ridge": {
+        "text": "He's behind that ridge.",
+        "sha256": "b457cd9dc33c0942eb2a8059d3edf4b9abf4d68a8f76d7c1f973cb3a88158f76",
+        "seed": 42
+      },
+      "aircraft": {
+        "text": "Aircraft incoming! Take cover!",
+        "sha256": "3b1a58f6bc40505fae3d0ea1c897bd9df5c419b787701c2d796cb5303665ba66",
         "seed": 42
       },
       "close-red": {
