@@ -14,8 +14,8 @@
     <script>
       addEventListener('error',function(e){if(!document.documentElement.classList.contains('game-loading'))return;if(e.message||['SCRIPT','LINK'].includes(e.target?.tagName)){var p=document.querySelector('#game-loading p');if(p){p.hidden=false;p.textContent='Could not load the game. Please reload the page.'}}},true);
     </script>
-    <script type="module" crossorigin src="./assets/index-DzqH417k.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BN_qxjHn.css">
+    <script type="module" crossorigin src="./assets/index-DlHWsxQw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BpRM2L8g.css">
   </head>
   <body aria-busy="true">
     <div id="game-loading" role="status" aria-live="polite" aria-label="Loading game"><div><p hidden></p><div class="loading-pulse" aria-hidden="true"></div><noscript>Enable JavaScript to play.</noscript></div></div>
@@ -371,6 +371,8 @@
                 <span>AI</span>
                 <button id="ai-basic" aria-pressed="true" title="Short memory and wider shots">Basic</button>
                 <button id="ai-intermediate" aria-pressed="false" title="Scouts for clear views, remembers sightings and estimates incoming fire">Intermediate</button>
+                <button id="ai-pro" aria-pressed="false" title="Leads visible moving targets and corrects missed shots faster">Pro</button>
+                <button id="ai-elite" aria-pressed="false" title="Anticipates movement, compensates for wind and seeks clear firing positions">Elite</button>
               </div>
               <div role="group" aria-label="Match mode">
                 <div role="group" aria-labelledby="free-for-all-label" aria-describedby="free-for-all-description">
