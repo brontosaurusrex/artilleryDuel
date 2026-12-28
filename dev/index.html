@@ -14,8 +14,8 @@
     <script>
       addEventListener('error',function(e){if(!document.documentElement.classList.contains('game-loading'))return;if(e.message||['SCRIPT','LINK'].includes(e.target?.tagName)){var p=document.querySelector('#game-loading p');if(p){p.hidden=false;p.textContent='Could not load the game. Please reload the page.'}}},true);
     </script>
-    <script type="module" crossorigin src="./assets/index-BvDgvbLr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BpRM2L8g.css">
+    <script type="module" crossorigin src="./assets/index-BEXtXOd6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cm1gSzUm.css">
   </head>
   <body aria-busy="true">
     <div id="game-loading" role="status" aria-live="polite" aria-label="Loading game"><div><p hidden></p><div class="loading-pulse" aria-hidden="true"></div><noscript>Enable JavaScript to play.</noscript></div></div>
@@ -24,6 +24,7 @@
       <main class="game-layout">
         <section class="battlefield" aria-label="Battlefield">
           <div id="canvas-container"></div>
+          <span id="safe-marker" hidden>SAFE</span>
           <header class="masthead">
             <div class="scoreboard" aria-label="Tank health">
               <div class="player-card red" id="player-0">
@@ -34,6 +35,7 @@
                   <div class="health-track"><i id="health-bar-0"></i></div>
                 </div>
               </div>
+              <span id="safe-hud" hidden><i id="safe-arrow"></i> Safe zone <span id="safe-distance"></span></span>
               <span class="versus">vs.</span>
               <div class="player-card blue" id="player-1">
                 <span class="player-dot"></span
@@ -369,10 +371,10 @@
               <span class="eyebrow">Choose a match</span>
               <div class="ai-difficulty" role="group" aria-label="AI difficulty">
                 <span>AI</span>
-                <button id="ai-basic" aria-pressed="true" title="Short memory and wider shots">Basic</button>
-                <button id="ai-intermediate" aria-pressed="false" title="Scouts for clear views, remembers sightings and estimates incoming fire">Intermediate</button>
-                <button id="ai-pro" aria-pressed="false" title="Leads visible moving targets and corrects missed shots faster">Pro</button>
-                <button id="ai-elite" aria-pressed="false" title="Anticipates movement, compensates for wind and seeks clear firing positions">Elite</button>
+                <button id="ai-basic" aria-pressed="true" title="Short memory and wider shots · Bomber aims at your current position">Basic</button>
+                <button id="ai-intermediate" aria-pressed="false" title="Scouts for clear views, remembers sightings and estimates incoming fire · Bomber leads moving targets">Intermediate</button>
+                <button id="ai-pro" aria-pressed="false" title="Leads visible moving targets and corrects missed shots faster · Bomber optimizes attack angle and timing">Pro</button>
+                <button id="ai-elite" aria-pressed="false" title="Anticipates movement, compensates for wind and seeks clear firing positions · Bomber predicts escape routes around obstacles">Elite</button>
               </div>
               <div role="group" aria-label="Match mode">
                 <div role="group" aria-labelledby="free-for-all-label" aria-describedby="free-for-all-description">
@@ -390,6 +392,13 @@
                     <button id="outnumbered-fast" title="Shots can overlap · 5-second reload · 20 seconds to fire">Fast</button>
                   </div>
                   <p class="mode-description" id="outnumbered-description">You’re Red vs. both AIs.</p>
+                </div>
+                <div role="group" aria-labelledby="bomber-label">
+                  <div class="match-choice">
+                    <span id="bomber-label">Tank vs Bomber</span>
+                    <button id="bomber-start" aria-describedby="bomber-description">Start</button>
+                  </div>
+                  <p class="mode-description" id="bomber-description">Reach safety or shoot it down.</p>
                 </div>
               </div>
               <button class="text-button" id="handoff-random">
